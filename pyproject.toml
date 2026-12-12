@@ -1,0 +1,18 @@
+[project]
+name = "rag"
+version = "0.1.0"
+description = "RAG system for answering questions about the vLLM codebase"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "fire>=0.7.0",
+    "pydantic>=2.0.0",
+    "tqdm>=4.66.0",
+]
+
+[dependency-groups]
+dev = [
+    "flake8>=7.0.0",
+    "mypy>=1.10.0",
+    "pytest>=8.0.0",
+]

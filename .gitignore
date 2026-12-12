@@ -1,2 +1,7 @@
 school_file/
-venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+.ipynb_checkpoints/
+data/
